@@ -1,2 +1,2 @@
 # Digital-Watch-Code-Assembly-
-A digital watch project developed in Assembly language that displays and updates time in real time, demonstrating low-level programming, timer interrupts, and hardware interaction concepts.
+This project implements a digital watch using Assembly language. It displays the current time and updates it continuously using low-level programming techniques. The project demonstrates concepts such as timer handling, display output, and efficient resource management in Assembly programming.
